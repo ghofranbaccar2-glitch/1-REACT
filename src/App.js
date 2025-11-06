@@ -19,7 +19,7 @@ function App() {
         </Navbar>
 
         {/* 🔹 Heading */}
-        <h1 className="text-center my-4">Welcome to My First React </h1>
+        <h1 className="text-center my-4">Welcome to My First React App </h1>
 
         {/* 🔹 Cards Section */}
         <Container>
